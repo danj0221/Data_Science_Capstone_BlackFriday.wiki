@@ -1,4 +1,4 @@
-**## HarvardX PH125.9x : Data Science: Capstone**
+##** HarvardX PH125.9x : Data Science: Capstone**
 
 The purpose of this project is to apply advanced machine learning techniques to a publicly available dataset as part of the 'Data Science: Capstone' course (PH125.9x) offered by edX HarvardX. The project goes beyond focuses on exploring and analyzing the data using machine learning algorithms.The goal is to gain insights from the analysis and effectively communicate the process and findings.
 
